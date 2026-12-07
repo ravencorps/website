@@ -39,6 +39,9 @@ ORG = {
     "slogan": "Ready for anything",
     "sameAs": ["https://www.facebook.com/ravencorpsglobal/"],
     "areaServed": "United Kingdom",
+    "founder": {"@type": "Person", "name": "Rob Cronan"},
+    "foundingDate": "2026",
+    "foundingLocation": {"@type": "Place", "name": "Frodsham, Cheshire"},
     "description": ("A community group, started in Frodsham, Cheshire, for adults who want real-world skills: "
                     "map and compass, bushcraft, first aid, fitness and being ready for emergencies."),
 }
