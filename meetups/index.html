@@ -235,6 +235,11 @@ p { margin: 0; }
 .ladder .now .age { color: var(--on-olive); opacity: 0.85; }
 .ladder .tag { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
 .note { margin-top: 18px; font-size: 0.98rem; color: var(--ink-2); max-width: 40em; }
+.family-signup { margin-top: clamp(32px, 5vw, 48px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4vw, 56px); align-items: start; scroll-margin-top: 24px; }
+.family-text h3 { margin: 0 0 10px; }
+.family-text p { max-width: 36em; color: var(--ink-2); }
+.family-text p + p { margin-top: 14px; }
+@media (max-width: 860px) { .family-signup { grid-template-columns: 1fr; } }
 @media (max-width: 860px) {
   .ladder { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ladder li:nth-child(4) { border-left: 0; }
@@ -449,7 +454,7 @@ p { margin: 0; }
      "name": "Can I bring my children?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Not yet. The meetups are for over-18s. Sections for children are planned to open from September 2027; you can register your interest using the sign-up form."
+      "text": "Not yet. The meetups are for over-18s. Sections for children are planned to open from September 2027; you can register your interest using the families form on our home page."
      }
     }
    ]
@@ -582,7 +587,7 @@ p { margin: 0; }
 <div class="faq-item"><h3>Can I come on my own?</h3><p>Yes. Most people will. You'll be in a small team as soon as we start.</p></div>
 <div class="faq-item"><h3>What happens if the weather&#x27;s bad?</h3><p>We go out in normal British weather, so dress for it. If the Met Office issues an amber warning, we'll postpone and email everyone by 6pm the evening before.</p></div>
 <div class="faq-item"><h3>Is there alcohol at The Roost?</h3><p>Only if you bring it. The Roost is a sit-down with a drink you've brought yourself: a hipflask, or a flask of tea, coffee or hot chocolate. If you're driving, make it the hot drink.</p></div>
-<div class="faq-item"><h3>Can I bring my children?</h3><p>Not yet. The meetups are for over-18s. Sections for children are planned to open from September 2027; you can register your interest using the sign-up form.</p></div>
+<div class="faq-item"><h3>Can I bring my children?</h3><p>Not yet. The meetups are for over-18s. Sections for children are planned to open from September 2027; you can register your interest using the families form on our home page.</p></div>
 </div>
         <p>More answers on the <a href="/faq/">FAQ page</a>, or email <span class="mail">hq@ravencorps.co.uk</span>.</p>
       </div>

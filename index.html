@@ -235,6 +235,11 @@ p { margin: 0; }
 .ladder .now .age { color: var(--on-olive); opacity: 0.85; }
 .ladder .tag { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
 .note { margin-top: 18px; font-size: 0.98rem; color: var(--ink-2); max-width: 40em; }
+.family-signup { margin-top: clamp(32px, 5vw, 48px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4vw, 56px); align-items: start; scroll-margin-top: 24px; }
+.family-text h3 { margin: 0 0 10px; }
+.family-text p { max-width: 36em; color: var(--ink-2); }
+.family-text p + p { margin-top: 14px; }
+@media (max-width: 860px) { .family-signup { grid-template-columns: 1fr; } }
 @media (max-width: 860px) {
   .ladder { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ladder li:nth-child(4) { border-left: 0; }
@@ -513,7 +518,17 @@ p { margin: 0; }
         <li><span class="sec">Commandos</span><span class="age">14–18</span></li>
         <li class="now"><span class="sec">Sabres</span><span class="age">18+</span><span class="tag">Meeting from January</span></li>
       </ol>
-      <p class="note">Register your interest through the sign-up form and tick the box for your child. We only ask for their age.</p>
+      <div class="family-signup" id="register-a-child">
+        <div class="family-text">
+          <h3>Register interest for your child</h3>
+          <p>Sections for children are planned to open from September 2027, once trained and checked leaders are in place. Register your interest and we'll email you when one is starting near you.</p>
+          <p>Please fill this in as the child's parent or guardian. We only ask for your child's age, not their name.</p>
+        </div>
+        <div class="form-card">
+          <div class="hs-form-frame" data-region="eu1" data-form-id="f9357134-9d30-4f12-b582-4b355776601b" data-portal-id="149830763"></div>
+          <p class="form-fallback">Form not showing? <a href="https://2h7e5n.share-eu1.hsforms.com/2-TVxNJ0wTxK1gks1V3ZgGw" target="_blank" rel="noopener">Open the families form</a></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -541,7 +556,7 @@ p { margin: 0; }
         <h2 id="signup-title">Sign up for the first meetup</h2>
         <p>Free for now, for over-18s, and no experience needed. Leave your details and we'll email you the meeting point.</p>
         <p><strong>Not near Frodsham?</strong> Sign up anyway and tell us your region. When enough people in an area have joined, and one of them would help lead it, we'll help start a chapter there.</p>
-        <p>Registering interest for a child, or want to help run it? Use the same form and tick the box that fits.</p>
+        <p>Want to help run it? Tick "Helping to run or instruct". Registering interest for a child? Use the <a href="#register-a-child">families form</a> instead.</p>
         <p class="cta-mail">Or email <span class="mail">hq@ravencorps.co.uk</span></p>
         <p class="small">We only use your details to contact you about Raven Corps. Our <a href="/privacy/">privacy notice</a> explains how.</p>
       </div>
@@ -603,17 +618,21 @@ p { margin: 0; }
     });
   })();
 
-  // Hide the "Form not showing?" link once the HubSpot form has loaded.
+  // Hide each "Form not showing?" link once its HubSpot form has loaded.
   (function () {
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".form-card"));
     var tries = 0;
     var timer = setInterval(function () {
-      var frame = document.querySelector(".hs-form-frame iframe");
-      if (frame && frame.getBoundingClientRect().height > 200) {
-        var fb = document.querySelector(".form-fallback");
-        if (fb) fb.hidden = true;
-        clearInterval(timer);
-      }
-      if (++tries > 40) clearInterval(timer);
+      cards = cards.filter(function (card) {
+        var frame = card.querySelector(".hs-form-frame iframe");
+        if (frame && frame.getBoundingClientRect().height > 200) {
+          var fb = card.querySelector(".form-fallback");
+          if (fb) fb.hidden = true;
+          return false;
+        }
+        return true;
+      });
+      if (!cards.length || ++tries > 40) clearInterval(timer);
     }, 500);
   })();
 </script>

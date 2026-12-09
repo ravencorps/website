@@ -235,6 +235,11 @@ p { margin: 0; }
 .ladder .now .age { color: var(--on-olive); opacity: 0.85; }
 .ladder .tag { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
 .note { margin-top: 18px; font-size: 0.98rem; color: var(--ink-2); max-width: 40em; }
+.family-signup { margin-top: clamp(32px, 5vw, 48px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4vw, 56px); align-items: start; scroll-margin-top: 24px; }
+.family-text h3 { margin: 0 0 10px; }
+.family-text p { max-width: 36em; color: var(--ink-2); }
+.family-text p + p { margin-top: 14px; }
+@media (max-width: 860px) { .family-signup { grid-template-columns: 1fr; } }
 @media (max-width: 860px) {
   .ladder { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ladder li:nth-child(4) { border-left: 0; }
@@ -459,12 +464,13 @@ p { margin: 0; }
         <ul>
           <li>Your email address and name.</li>
           <li>Your town or village and your region, so we know where people want chapters.</li>
-          <li>What you're interested in: the meetups, helping to run or instruct, registering a child, or just keeping in touch.</li>
+          <li>What you're interested in: the meetups, helping to run or instruct, or just keeping in touch.</li>
           <li>Any skills or experience you choose to tell us about, and whether you'd help start a chapter.</li>
           <li>Your mobile number, only if you give it.</li>
           <li>That you've confirmed you're 18 or over.</li>
-          <li>If you register interest for a child, their age only. We don't ask for children's names.</li>
         </ul>
+        <h3>When you register interest for a child</h3>
+        <p>We ask for your email address and name, your town or village and region, that you're 18 or over, and your child's age. We only ask for their age, never their name. We use these details to tell you when a section for children is starting near you, and to send you news about Raven Corps if you tick the box.</p>
         <h3>When you contact us</h3>
         <p>If you email us or message our Facebook Page, we keep your message and your contact details so we can reply.</p>
         <h3>When you visit this website</h3>
@@ -472,7 +478,7 @@ p { margin: 0; }
 
         <h2>Why we use it</h2>
         <dl class="details why-list">
-          <div><dt>Because you asked us to</dt><dd>To email you about meetups, including the meeting point, and news about Raven Corps; to text you on a meetup day if plans change, if you gave your mobile; and to get in touch about starting a chapter near you, if you said you'd help. Every email has an unsubscribe link, and you can withdraw at any time.</dd></div>
+          <div><dt>Because you asked us to</dt><dd>To email you about meetups, including the meeting point, and news about Raven Corps; to text you on a meetup day if plans change, if you gave your mobile; to get in touch about starting a chapter near you, if you said you'd help; and to tell you when a section for children is starting near you, if you registered interest for a child. Every email has an unsubscribe link, and you can withdraw at any time.</dd></div>
           <div><dt>To answer you</dt><dd>To reply when you contact us. The law calls this our "legitimate interests".</dd></div>
           <div><dt>To run the website</dt><dd>To count visits anonymously and keep the site working (legitimate interests), and HubSpot's visit tracking only if you accept its cookies (consent).</dd></div>
         </dl>
