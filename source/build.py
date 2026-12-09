@@ -113,6 +113,7 @@ FOOTER = """<footer class="foot">
       <a href="/start-a-chapter/">Start a chapter</a>
       <a href="/faq/">FAQ</a>
       <a href="/about/">About</a>
+      <a href="/privacy/">Privacy</a>
       <a href="/cookies/">Cookies</a>
     </nav>
     <p>Frodsham, Cheshire · <span class="mail">hq@ravencorps.co.uk</span></p>
