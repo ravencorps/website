@@ -113,6 +113,7 @@ FOOTER = """<footer class="foot">
       <a href="/start-a-chapter/">Start a chapter</a>
       <a href="/faq/">FAQ</a>
       <a href="/about/">About</a>
+      <a href="/cookies/">Cookies</a>
     </nav>
     <p>Frodsham, Cheshire · <span class="mail">hq@ravencorps.co.uk</span></p>
     <p class="social"><a href="https://www.facebook.com/ravencorpsglobal/" target="_blank" rel="noopener">Facebook</a></p>
@@ -251,6 +252,8 @@ def render(meta, body):
 </script>
 <script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<!-- HubSpot tracking code. Its cookie banner asks first: no tracking cookies until the visitor accepts. -->
+<script type="text/javascript" id="hs-script-loader" async defer src="https://js-eu1.hs-scripts.com/149830763.js"></script>
 </head>
 <body>
 {header(path)}
